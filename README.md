@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · tanmay-boop-hash</sub></p>
 <h1>Tanmay Sonkar</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Full-stack / AI engineer</h2>
 <p>Third year undergrad at IIT Bombay, deeply interested in Web Dev, Software, AI Engineering, Gen AI. Building, learning and growing everyday all by myself.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Mumbai, Maharashtra</sub></p>
@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · HTML · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Full-stack / AI engineer · Jupyter Notebook · HTML · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>17 repositories · 1 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>222 contributions · 85 active days</p></td>
 </tr>
