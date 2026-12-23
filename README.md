@@ -2,7 +2,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=tanmay-boop-hash&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183936023%3Fu%3D2e339c9ecaa26b6b5fd890f1d80d3d2d861a37b6%26v%3D4" alt="tanmay-boop-hash hero visual" />
 </p>
 
-<p align="center"><b>Tanmay Sonkar</b> · Frontend or full-stack engineer<br/><sub>Third year undergrad at IIT Bombay, deeply interested in Web Dev, Software,  AI Engineering, Gen AI. Building, learning and growing everyday all by myself.</sub></p>
+<p align="center"><b>Tanmay Sonkar</b> · Full-stack / AI engineer<br/><sub>Third year undergrad at IIT Bombay, deeply interested in Web Dev, Software,  AI Engineering, Gen AI. Building, learning and growing everyday all by myself.</sub></p>
 
 <p align="center"><a href="https://github.com/tanmay-boop-hash">GitHub</a> · <a href="https://x.com/Tanmay976">X</a></p>
 
