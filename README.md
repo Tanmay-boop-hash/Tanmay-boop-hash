@@ -1,18 +1,68 @@
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=tanmay-boop-hash&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183936023%3Fu%3D2e339c9ecaa26b6b5fd890f1d80d3d2d861a37b6%26v%3D4" alt="tanmay-boop-hash hero visual" />
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/tanmay_sonkar._?igsh=cW04c3Q0NzJzNDA4) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/tanmay-sonkar-670aaa330) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/Tanmay976) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tanmaysonkar24@gmail.com) 
+<p align="center"><b>Tanmay Sonkar</b> · Frontend or full-stack engineer<br/><sub>Third year undergrad at IIT Bombay, deeply interested in Web Dev, Software,  AI Engineering, Gen AI. Building, learning and growing everyday all by myself.</sub></p>
 
-# 💻 Tech Stack:
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Tanmay-boop-hash&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Tanmay-boop-hash&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Tanmay-boop-hash&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center"><a href="https://github.com/tanmay-boop-hash">GitHub</a> · <a href="https://x.com/Tanmay976">X</a></p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Tanmay-boop-hash&limit=5&theme=radical&combine_all_yearly_contributions=true)
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
----
-[![](https://komarev.com/ghpvc/?username=Tanmay-boop-hash&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=tanmay-boop-hash&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183936023%3Fu%3D2e339c9ecaa26b6b5fd890f1d80d3d2d861a37b6%26v%3D4" alt="tanmay-boop-hash projects visual" />
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- - [flo-payments](https://github.com/Tanmay-boop-hash/flo-payments) · ★ 1 — A full-stack payment system with atomic wallet transfers, double-entry ledger, state machine-enforce
+- [agent-payment-guardrails](https://github.com/Tanmay-boop-hash/agent-payment-guardrails) · ★ 0 — Policy guardrails for AI agents that call PayPal. Pure-Python rules, atomic budget reservation, huma
+- [Gnani-AI-kasauti](https://github.com/Tanmay-boop-hash/Gnani-AI-kasauti) · ★ 0 — Regression test for Indian-language voice AI models of Gnani AI: synthesizes known phone numbers, am
+- [SMPWebsite](https://github.com/SMPWeb2025/SMPWebsite) · ★ 0
+- [RoadScan---Road-Damage-Detection](https://github.com/Tanmay-boop-hash/RoadScan---Road-Damage-Detection) · ★ 0 — Full-stack road damage detection system using YOLOv8 fine-tuned on RDD2022 India dataset. Detects an
+- [Air-Gesture-Media-Controller](https://github.com/Tanmay-boop-hash/Air-Gesture-Media-Controller) · ★ 0 — A real time hand-gesture recognition system that controls media playback and system volumes using ai -->
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=tanmay-boop-hash&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183936023%3Fu%3D2e339c9ecaa26b6b5fd890f1d80d3d2d861a37b6%26v%3D4" alt="tanmay-boop-hash stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>18</b> public repositories, <b>1</b> stars, <b>228</b> contributions in the last year, a longest streak of <b>15</b> days and <b>2</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=tanmay-boop-hash&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183936023%3Fu%3D2e339c9ecaa26b6b5fd890f1d80d3d2d861a37b6%26v%3D4" alt="tanmay-boop-hash stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=tanmay-boop-hash&theme=neon" alt="tanmay-boop-hash contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=tanmay-boop-hash&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183936023%3Fu%3D2e339c9ecaa26b6b5fd890f1d80d3d2d861a37b6%26v%3D4" alt="tanmay-boop-hash social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Tanmay Sonkar · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
